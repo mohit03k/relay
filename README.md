@@ -4,6 +4,7 @@ Relay is a mobile-responsive email management prototype for personal assistants 
 
 ## What the prototype demonstrates
 [![Demo GIF](./assets/relay.gif)](https://www.loom.com/share/d232db53afa9473eb9ff698ce86bc2d4)
+[Walkthrough](https://www.loom.com/share/d232db53afa9473eb9ff698ce86bc2d4)
 
 - Assistant signup and sign-in, followed by a simulated Gmail or Outlook connection with visible connection and sample-data status.
 - An assistant inbox with overview counts, search, filters, segments, full conversation history, summaries, important dates, and follow-ups.
